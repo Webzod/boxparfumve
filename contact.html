@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Consulta por tu pedido o recibe ayuda para elegir una fragancia de Box Parfum.">
+  <title>Contacto y pedidos | Box Parfum</title>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_VE">
+  <meta property="og:site_name" content="Box Parfum">
+  <meta property="og:title" content="Pedidos y asesoría | Box Parfum">
+  <meta property="og:description" content="Déjanos tus datos y coordinemos tu pedido de fragancias Box Parfum por WhatsApp.">
+  <meta property="og:image" content="assets/box-parfum-og.png">
+  <meta property="og:image:alt" content="Selección de fragancias Box Parfum en una composición elegante de tonos oscuros y dorados">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pedidos y asesoría | Box Parfum">
+  <meta name="twitter:description" content="Déjanos tus datos y coordinemos tu pedido de fragancias Box Parfum por WhatsApp.">
+  <meta name="twitter:image" content="assets/box-parfum-og.png">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+  <script src="products.js" defer></script>
+  <script src="contact.js" defer></script>
+</head>
+<body>
+  <div class="announcement">
+    <span>BOX PARFUM</span><span class="announcement-divider" aria-hidden="true"></span>
+    <p>Estamos aquí para ayudarte a encontrar tu esencia</p>
+    <a href="index.html#catalogo">Volver al catálogo <span aria-hidden="true">↗</span></a>
+  </div>
+
+  <header class="site-header">
+    <div class="header-identity">
+      <a class="brand" href="index.html#inicio" aria-label="Box Parfum, ir al inicio">
+        <img class="brand-logo" src="assets/box-parfum-logo.png" alt="Logo de Box Parfum">
+      </a>
+      <div class="hours-status"><span class="hours-dot" aria-hidden="true"></span><span>Atención personalizada por WhatsApp</span></div>
+    </div>
+    <nav class="navigation" id="primary-navigation" aria-label="Navegación principal">
+      <a href="index.html#inicio">Inicio</a>
+      <a href="index.html#catalogo">Fragancias</a>
+      <a href="index.html#nosotros">Nosotros</a>
+      <a href="index.html#envios">Envíos</a>
+      <a href="contact.html" aria-current="page">Contacto</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Cambiar a modo claro" title="Cambiar a modo claro">
+        <svg class="theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+        <svg class="theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"></path></svg>
+        <span data-theme-label>Claro</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="contact-cta contact-page">
+      <div class="contact-glow" aria-hidden="true"></div>
+      <div class="contact-layout contact-page-layout section-shell">
+        <div class="contact-content reveal">
+          <p class="eyebrow"><span class="eyebrow-line"></span> BOX PARFUM · ATENCIÓN AL CLIENTE</p>
+          <h1 class="contact-page-title">COMPLETA<br><em>TU PEDIDO.</em></h1>
+          <p>Déjanos tus datos y cuéntanos qué necesitas. Si ya tienes un pedido, elige cómo quieres recibirlo y lo coordinamos por WhatsApp.</p>
+          <p class="price-notice">Los precios del catálogo son referenciales y se confirman antes de comprar. Tasa oficial BCV: <span data-rate-status role="status" aria-live="polite">consultando tasa oficial…</span></p>
+
+          <aside class="order-summary" data-order-summary aria-live="polite">
+            <h2>RESUMEN DEL PEDIDO</h2>
+            <p class="order-summary-empty" data-order-empty>No agregaste fragancias todavía. Puedes enviar una consulta o volver al catálogo.</p>
+            <div class="order-summary-list" data-order-list></div>
+            <div class="order-summary-total" data-order-total hidden>
+              <span>Subtotal referencial</span>
+              <strong><span data-order-usd></span><br><span data-order-bs></span></strong>
+            </div>
+            <p class="order-summary-rate" data-order-rate hidden></p>
+          </aside>
+        </div>
+
+        <form class="contact-form reveal" id="contact-form" data-contact-form>
+          <div class="contact-form-grid">
+            <label class="form-field" for="contact-name">Nombre completo
+              <input id="contact-name" name="name" type="text" autocomplete="name" placeholder="¿Cómo te llamas?" required>
+            </label>
+            <label class="form-field" for="contact-email">Correo electrónico
+              <input id="contact-email" name="email" type="email" autocomplete="email" placeholder="nombre@correo.com" required>
+            </label>
+
+            <fieldset class="delivery-method form-field-wide" data-delivery-method hidden>
+              <legend>¿Cómo quieres recibir tu pedido?</legend>
+              <label class="delivery-option">
+                <input type="radio" name="deliveryMethod" value="delivery" checked>
+                <span>Envío a domicilio</span>
+              </label>
+              <label class="delivery-option">
+                <input type="radio" name="deliveryMethod" value="coordinate">
+                <span>Coordinar envío por WhatsApp</span>
+              </label>
+            </fieldset>
+
+            <div class="shipping-fields" data-shipping-fields hidden>
+              <label class="form-field" for="contact-state">Estado
+                <select class="form-select" id="contact-state" name="state" required>
+                  <option value="" selected disabled>Selecciona tu estado</option>
+                  <option>Amazonas</option>
+                  <option>Anzoátegui</option>
+                  <option>Apure</option>
+                  <option>Aragua</option>
+                  <option>Barinas</option>
+                  <option>Bolívar</option>
+                  <option>Carabobo</option>
+                  <option>Cojedes</option>
+                  <option>Delta Amacuro</option>
+                  <option>Distrito Capital</option>
+                  <option>Dependencias Federales</option>
+                  <option>Falcón</option>
+                  <option>Guárico</option>
+                  <option>La Guaira</option>
+                  <option>Lara</option>
+                  <option>Mérida</option>
+                  <option>Miranda</option>
+                  <option>Monagas</option>
+                  <option>Nueva Esparta</option>
+                  <option>Portuguesa</option>
+                  <option>Sucre</option>
+                  <option>Táchira</option>
+                  <option>Trujillo</option>
+                  <option>Yaracuy</option>
+                  <option>Zulia</option>
+                </select>
+              </label>
+              <label class="form-field" for="contact-city">Ciudad o municipio
+                <input id="contact-city" name="city" type="text" autocomplete="address-level2" placeholder="Ciudad o municipio" required>
+              </label>
+              <label class="form-field form-field-wide" for="contact-address">Dirección de entrega
+                <textarea id="contact-address" name="address" rows="3" autocomplete="street-address" placeholder="Calle, edificio, casa y referencias" required></textarea>
+              </label>
+            </div>
+            <p class="shipping-note form-field-wide" data-shipping-note hidden>Coordinaremos por WhatsApp los detalles y opciones de envío disponibles para tu zona.</p>
+
+            <label class="form-field form-field-wide" for="contact-message"><span data-message-label>Cuéntanos qué necesitas</span>
+              <textarea id="contact-message" name="message" rows="3" placeholder="Indicaciones adicionales o tu consulta"></textarea>
+            </label>
+          </div>
+          <button class="button button-gold contact-submit" type="submit" data-submit-label>Enviar pedido por WhatsApp <span aria-hidden="true">↗</span></button>
+          <p class="contact-form-note" data-form-note>Al continuar, WhatsApp abrirá tu consulta para que la revises y la envíes. El sitio no almacena tus datos ni procesa pagos.</p>
+          <p class="contact-form-status" data-contact-status role="status" aria-live="polite"></p>
+        </form>
+
+        <aside class="online-info" aria-labelledby="contact-info-title">
+          <p class="eyebrow"><span class="eyebrow-line"></span> ATENCIÓN ONLINE</p>
+          <h2 class="online-info-title" id="contact-info-title">TU PEDIDO, A TU MANERA.</h2>
+          <p class="online-info-note">Somos una perfumería online. Te acompañamos por WhatsApp para confirmar cada detalle antes de comprar.</p>
+          <div class="contact-info-grid">
+            <div><span>01</span><h3>Confirma tu fragancia</h3><p>Los precios publicados son referenciales; confirmaremos precio y disponibilidad contigo.</p></div>
+            <div><span>02</span><h3>Coordina la entrega</h3><p>Indica tu zona o acuerda por WhatsApp la opción de envío disponible.</p></div>
+            <div><span>03</span><h3>Compra con claridad</h3><p>No se realizan pagos en esta página. Revisarás y enviarás tu mensaje desde WhatsApp.</p></div>
+          </div>
+        </aside>
+      </div>
+      <div class="contact-watermark" aria-hidden="true">BP</div>
+    </section>
+  </main>
+
+  <footer class="site-footer reveal">
+    <a class="footer-brand" href="index.html#inicio" aria-label="Box Parfum, volver al inicio"><img class="footer-logo" src="assets/box-parfum-logo.png" alt="Logo de Box Parfum"></a>
+    <p>Elige tu esencia. Deja tu huella.</p>
+    <div class="footer-links"><a href="index.html#catalogo">Fragancias</a><a href="index.html#envios">Pedidos</a><a href="index.html#inicio">Inicio ↗</a></div>
+    <div class="footer-bottom"><small>© <span data-year></span> Box Parfum · Precios y disponibilidad sujetos a confirmación.</small></div>
+  </footer>
+
+  <nav class="mobile-bottom-nav" aria-label="Navegación inferior">
+    <a href="index.html#inicio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v12h14V9M9 21v-7h6v7"></path></svg><span>Inicio</span></a>
+    <a href="index.html#catalogo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect></svg><span>Catálogo</span></a>
+    <a href="index.html#nosotros"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3"></circle><path d="M5 21v-2a7 7 0 0 1 14 0v2z"></path></svg><span>Nosotros</span></a>
+    <a href="index.html#envios"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 7 9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10"></path></svg><span>Pedidos</span></a>
+    <a href="#contact-form" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-5.3A8.5 8.5 0 1 1 21 11.5Z"></path><path d="M8 9h8M8 13h5"></path></svg><span>Contacto</span></a>
+  </nav>
+</body>
+</html>
